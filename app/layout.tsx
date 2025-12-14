@@ -10,9 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "VHS Studio - VFX / Studio",
+  title: "Horizon Studio",
   description:
-    "A VFX studio specialized in visual effects, post-production, 3D, compositing, and grading",
+    "A Horizon studio specialized in visual effects, post-production, 3D, compositing, and grading",
 };
 
 export default function RootLayout({
@@ -23,7 +23,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} font-sans antialiased`}>
-
         {children}
       </body>
     </html>

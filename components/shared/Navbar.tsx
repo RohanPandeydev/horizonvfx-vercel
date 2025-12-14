@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import React from 'react'
 
 const Navbar = () => {
@@ -11,17 +12,16 @@ const Navbar = () => {
           <div className="flex flex-col">
             {/* Colored horizontal lines (TV test pattern) */}
             <div className="flex flex-col mb-1">
-              <div className="h-[2px] w-12 bg-red-500"></div>
-              <div className="h-[2px] w-12 bg-orange-500"></div>
-              <div className="h-[2px] w-12 bg-yellow-500"></div>
-              <div className="h-[2px] w-12 bg-green-500"></div>
-              <div className="h-[2px] w-12 bg-blue-500"></div>
-              <div className="h-[2px] w-12 bg-purple-500"></div>
+              <div className="h-0.5 w-12 bg-red-500"></div>
+              <div className="h-0.5 w-12 bg-orange-500"></div>
+              <div className="h-0.5 w-12 bg-yellow-500"></div>
+              <div className="h-0.5 w-12 bg-green-500"></div>
+              <div className="h-0.5 w-12 bg-blue-500"></div>
+              <div className="h-0.5 w-12 bg-purple-500"></div>
             </div>
             {/* VHS ENTERTAINMENT text */}
             <div className="text-white font-bold">
-              <span className="text-2xl">VHS</span>
-              <span className="ml-2 text-sm font-normal">ENTERTAINMENT</span>
+             <Image src="logo.svg" alt="Logo" width={160} height={41} priority/>
             </div>
           </div>
           
