@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import ShutterPreloader from "@/components/shared/ShutterPreloader";
+// import ShutterPreloader from "@/components/shared/ShutterPreloader";
 
 const inter = Inter({
   variable: "--font-inter",
